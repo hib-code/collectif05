@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Collectif 05 : cinq profils en développement, DevSecOps et cybersécurité.">
+  <title>Collectif 05 — Développer. Sécuriser.</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body id="accueil">
+  <a class="skip-link" href="#contenu">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#accueil">
+        <span class="brand-mark" aria-hidden="true">C/05</span>
+        Collectif 05
+      </a>
+
+      <button class="menu-button" type="button"
+        aria-expanded="false" aria-controls="navigation" hidden>
+        Menu
+      </button>
+
+      <nav id="navigation" class="nav" aria-label="Navigation principale">
+        <a href="#expertises">Expertises</a>
+        <a href="#projets">Projets</a>
+        <a href="#equipe">Équipe</a>
+        <a class="nav-contact" href="#contact">
+          Contact <span aria-hidden="true">↗</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenu" tabindex="-1">
+    <section class="wrap hero" aria-labelledby="titre">
+      <div>
+        <p class="eyebrow accent">Portfolio d’équipe / Développement &amp; sécurité</p>
+        <h1 id="titre">Développer.<br><span class="accent">Sécuriser.</span></h1>
+        <p class="hero-description">
+          Cinq profils, une ambition commune : concevoir des applications,
+          automatiser leur livraison et intégrer la sécurité dès le départ.
+        </p>
+        <div class="actions">
+          <a class="button button-primary" href="#projets">
+            Voir les projets <span aria-hidden="true">↘</span>
+          </a>
+          <a class="button" href="#equipe">Rencontrer l’équipe</a>
+        </div>
+      </div>
+
+      <div class="hero-poster" aria-hidden="true">
+        <div class="poster-line eyebrow">
+          <span>Index / Équipe</span><span class="accent">[ C.05 ]</span>
+        </div>
+        <div class="poster-number">05</div>
+        <div class="poster-line eyebrow">
+          <span>Une équipe,<br>cinq profils</span><span>Dev / Sec / Ops</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="discipline-band">
+      <ul class="wrap disciplines" aria-label="Les expertises du collectif">
+        <li><span>01 /</span> Développement</li>
+        <li><span>02 /</span> DevSecOps</li>
+        <li><span>03 /</span> Cybersécurité</li>
+      </ul>
+    </div>
+
+    <div class="paper">
+      <section class="wrap section" id="expertises" aria-labelledby="titre-expertises">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">01 / Expertises</p>
+            <h2 id="titre-expertises">Ce qu’on fait</h2>
+          </div>
+          <p>Du premier écran à la mise en ligne, on pense le développement
+            et la sécurité ensemble.</p>
+        </div>
+
+        <div class="expertise-grid">
+          <article class="paper-card">
+            <p class="card-index eyebrow">[ 01 ]</p>
+            <h3>Développement</h3>
+            <p>Concevoir des interfaces, développer des API et relier les
+              applications à leurs données.</p>
+          </article>
+          <article class="paper-card">
+            <p class="card-index eyebrow">[ 02 ]</p>
+            <h3>DevSecOps</h3>
+            <p>Automatiser les builds, les tests et les déploiements avec des
+              contrôles de sécurité intégrés.</p>
+          </article>
+          <article class="paper-card">
+            <p class="card-index eyebrow">[ 03 ]</p>
+            <h3>Cybersécurité</h3>
+            <p>Repérer les risques, renforcer la configuration et vérifier
+              les mesures de protection.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="wrap section projects-section" id="projets" aria-labelledby="titre-projets">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">02 / Projets</p>
+            <h2 id="titre-projets">Projets à explorer</h2>
+          </div>
+          <p>Deux idées de projet pour mettre nos compétences en pratique.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project">
+            <div class="project-diagram diagram-dark">
+              <div class="diagram-header eyebrow">
+                <span>Piste / 01</span><span>Schéma de principe</span>
+              </div>
+              <ol class="steps" aria-label="Architecture de l’application">
+                <li>Interface</li>
+                <li>API</li>
+                <li>Données</li>
+              </ol>
+            </div>
+            <div class="project-body">
+              <h3>Application web sécurisée</h3>
+              <p>Concevoir une application avec authentification, gestion des
+                accès et tests des parcours essentiels.</p>
+              <p class="eyebrow">Interface / API / Accès</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <div class="project-diagram">
+              <div class="diagram-header eyebrow">
+                <span>Piste / 02</span><span>Schéma de principe</span>
+              </div>
+              <ol class="steps" aria-label="Étapes du pipeline">
+                <li>Build</li>
+                <li>Tests</li>
+                <li>Contrôles</li>
+              </ol>
+            </div>
+            <div class="project-body">
+              <h3>Pipeline de livraison sécurisé</h3>
+              <p>Automatiser les tests, vérifier les dépendances et bloquer une
+                mise en production si un contrôle échoue.</p>
+              <p class="eyebrow">CI/CD / Tests / Contrôles</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <section class="wrap section" id="equipe" aria-labelledby="titre-equipe">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow accent">03 / Équipe</p>
+          <h2 id="titre-equipe">Cinq profils, un collectif.</h2>
+        </div>
+        <p>Une spécialité DevSecOps et quatre profils en développement
+          et cybersécurité.</p>
+      </div>
+
+      <ul class="team-grid">
+        <li class="member featured">
+          <p class="card-index eyebrow">Membre / 01</p>
+          <h3> <a href="https://mon-portfolio-main.vercel.app/">rochdi hiba</a> </h3>
+          <p>DevSecOps</p>
+        </li>
+        <li class="member">
+          <p class="card-index eyebrow">Membre / 02</p>
+          <h3>Anass</h3>
+          <p>Développement<br>&amp; cybersécurité</p>
+        </li>
+        <li class="member">
+          <p class="card-index eyebrow">Membre / 03</p>
+          <h3>Taha</h3>
+          <p>Développement<br>&amp; cybersécurité</p>
+        </li>
+        <li class="member">
+          <p class="card-index eyebrow">Membre / 04</p>
+          <h3>Laaroussi</h3>
+          <p>Développement<br>&amp; cybersécurité</p>
+        </li>
+        <li class="member">
+          <p class="card-index eyebrow">Membre / 05</p>
+          <h3>Khadija</h3>
+          <p>Développement<br>&amp; cybersécurité</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="titre-contact">
+      <div class="wrap contact-inner">
+        <div class="contact-index eyebrow">
+          <span>04 / Contact</span><span>Collectif 05</span>
+        </div>
+        <div class="section-header">
+          <h2 id="titre-contact">Un projet à construire<br>ensemble ?</h2>
+          <p>Parlons de votre application, de son déploiement ou de sa sécurité.</p>
+          <a href="mailto:collectif05.contact@gmail.com">
+		  Contactez-nous
+	  </a>
+        </div>
+        <!-- Ajoutez ici un lien mailto: avec votre adresse d’équipe. -->
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <a class="brand" href="#accueil">Collectif 05</a>
+    <p class="eyebrow">Développement / DevSecOps / Cybersécurité</p>
+  </footer>
+</body>
+</html>
