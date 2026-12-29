@@ -1,0 +1,49 @@
+name: Propose a learning session
+description: Suggest a safe, collaborative cybersecurity learning session.
+title: "[SESSION] "
+labels: ["learning-session"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      description: What should the community learn?
+      placeholder: Linux fundamentals, log analysis, web security...
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Learning area
+      options:
+        - Foundations
+        - Red Team (authorized labs only)
+        - Blue Team
+        - Network & Infrastructure
+        - CTF
+    validations:
+      required: true
+  - type: textarea
+    id: objectives
+    attributes:
+      label: Learning objectives
+      description: What should participants understand or practice?
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Lab and authorization
+      description: Describe the training platform or isolated lab and confirm the scope is authorized.
+    validations:
+      required: true
+  - type: input
+    id: duration
+    attributes:
+      label: Estimated duration
+      placeholder: 60 minutes
+  - type: textarea
+    id: preparation
+    attributes:
+      label: Preparation and resources
+      description: List prerequisites and official learning resources.
